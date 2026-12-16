@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Uniwersalny Konfigurator Radiowy Proxima: VID 0x04D8 (1240), PID 0x55AB (21931) -->
+    <usb-device vendor-id="1240" product-id="21931" />
+</resources>
