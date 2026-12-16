@@ -29,7 +29,7 @@ Każda kolejna wersja jest podpisana tym samym kluczem, więc instaluje się na 
 1. Skopiuj `.apk` na telefon i zainstaluj (Android zapyta o zgodę na instalację z nieznanych źródeł).
 2. Podłącz konfigurator przez przejściówkę OTG (USB-C ↔ USB-A, ta sama co do GPROG).
 3. Android zapyta, czy otworzyć „Kalendarz Polowy”. Zaznacz „zawsze” i zatwierdź.
-4. Naciśnij „Szukaj kontrolerów”, wybierz kontroler, wpisz PIN (domyślnie 0000) i naciśnij „Odczytaj nastawy”.
+4. Naciśnij „Szukaj kontrolerów”, wybierz kontroler, sprawdź PIN (domyślnie 1234, aplikacja zapamiętuje ostatni działający PIN każdego kontrolera) i naciśnij „Odczytaj nastawy”.
 
 ## Log i diagnostyka
 - Ostatnie komunikaty są widoczne na dole ekranu.
