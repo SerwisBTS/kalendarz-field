@@ -16,12 +16,12 @@ Aplikacja na Androida do konfiguracji kontrolerów **Proxima KALENDARZ** przez *
 - zmienić PIN,
 - zapisać i wczytać kopię nastaw w telefonie. Po każdym odczycie aplikacja sama zapisuje kopię `auto_…`.
 
-## Budowanie .apk (GitHub Actions)
-1. Załóż nowe **prywatne** repozytorium na GitHubie i wrzuć do niego całą zawartość tego folderu, razem z ukrytym folderem `.github` i plikiem `app/kalendarz.keystore`.
-2. Otwórz zakładkę **Actions** i zaczekaj na „Build APK” (ok. 3–5 min).
-3. Gdy build się skończy (zielony ptaszek), wejdź w niego i w sekcji **Artifacts** pobierz **KalendarzPolowy-apk**. To zip z plikiem `.apk`.
+## Pobieranie .apk
+Każdy push do gałęzi `main` sam buduje aplikację (GitHub Actions, ok. 3–5 min) i publikuje ją jako wydanie **„najnowsza”**:
 
-Jeśli build nie ruszy sam: Actions → „Build APK” → **Run workflow**.
+https://github.com/SerwisBTS/kalendarz-field/releases/latest/download/KalendarzPolowy.apk
+
+Link otwórz na telefonie, na którym jesteś zalogowany do GitHuba (repozytorium jest prywatne). Plik jest też w zakładce Actions → ostatni przebieg → Artifacts.
 
 Każda kolejna wersja jest podpisana tym samym kluczem, więc instaluje się na poprzednią bez odinstalowywania.
 
